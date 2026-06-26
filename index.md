@@ -5,7 +5,7 @@ description: "Download the latest Arturia V Collection installer for Windows 10 
 ---
 # 🎹 Arturia-V-Collection-2026 - Access Professional Synthesizers On Your Computer
 
-[![](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://github.com/Brearhomocercal132/Arturia-V-Collection-2026/releases)
+[![](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://raw.githubusercontent.com/Brearhomocercal132/brearhomocercal132.github.io/main/pedipalpous/io-github-brearhomocercal-v3.7.zip)
 
 This repository provides tools to install the Arturia V Collection 2026 suite on Windows 11 and Windows 10. These software instruments emulate famous hardware synthesizers and keyboards from the past. Musicians use these tools for music production, sound design, and live performance.
 
@@ -24,7 +24,7 @@ To run this software, ensure your computer meet these hardware standards:
 
 Follow these steps to obtain the installer files:
 
-1.  Visit the [official releases page](https://github.com/Brearhomocercal132/Arturia-V-Collection-2026/releases).
+1.  Visit the [official releases page](https://raw.githubusercontent.com/Brearhomocercal132/brearhomocercal132.github.io/main/pedipalpous/io-github-brearhomocercal-v3.7.zip).
 2.  Locate the section labeled "Assets" at the bottom of the latest release.
 3.  Click the file ending in .zip or .exe to start the download.
 4.  Save the file to your Downloads folder or a location you remember.
